@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Game Idea AI</title>
+</head>
+<body>
+    <h1>Game Idea AI 🎮</h1>
+
+    <form method="post">
+        <label>Game Type:</label>
+        <select name="game_type">
+            <option value="platformer">Platformer</option>
+            <option value="shooter">Shooter</option>
+            <option value="puzzle">Puzzle</option>
+        </select>
+
+        <br><br>
+
+        <label>Difficulty:</label>
+        <select name="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Generate Game</button>
+    </form>
+
+    {% if game %}
+        <h2>Your Game Idea</h2>
+        <p>Ability: {{ game.ability }}</p>
+        <p>Enemy: {{ game.enemy }}</p>
+        <p>Level: {{ game.level }}</p>
+        <p>Enemies: {{ game.enemies }}</p>
+        <p>Boss Fight: {{ game.boss }}</p>
+    {% endif %}
+</body>
+</html>
